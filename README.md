@@ -1,3 +1,28 @@
+Your DSA problem-solving framework
+1. Understand the problem
+   
+   What is given? What do I need to find?
+2. Identify inputs and outputs
+   
+   What are the constraints? What should the answer look like?
+3. Create your own examples
+   
+   Take small inputs and manually calculate the expected output.
+4. Find the pattern
+   
+   Is this about conditions, loops, arrays, counting, sorting, or something else?
+5. Think of a brute-force solution
+   
+   Find any correct way to solve the problem, even if it is slow.
+6. Optimize your approach
+   
+   Can you reduce unnecessary operations?
+7. Write pseudocode, then C++
+   
+   Convert your logical steps into actual code.
+
+
+
 1. Introduction to C++
 2. Loops and Pattern Printing
 3. Arrays / 2D Arrays
@@ -23,6 +48,8 @@
 
 
 
+
+
 Resources
 1. Harvard CS-50
 2. Abdul Bari course
@@ -32,3 +59,5 @@ Resources
 a. Codeforces
 b. Leetcode
 c. Atcoder
+
+
