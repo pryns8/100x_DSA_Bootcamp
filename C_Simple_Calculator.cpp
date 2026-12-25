@@ -9,12 +9,12 @@ const int MOD = 1e9 + 7;
 const int INF = 1e9;
 
 void solve() {
-    int a,b;
-    cin>>a>>b;
+    ll a, b;
+    cin >> a >> b;
 
-    cout<<a<<" + "<<b<<" = "<<a+b<<endl;
-    cout<<a<<" * "<<b<<" = "<<a*b<<endl;
-    cout<<a<<" - "<<b<<" = "<<a-b<<endl;
+    cout << a << " + " << b << " = " << a + b << '\n';
+    cout << a << " * " << b << " = " << a * b << '\n';
+    cout << a << " - " << b << " = " << a - b << '\n';
 }
 
 int main() {
