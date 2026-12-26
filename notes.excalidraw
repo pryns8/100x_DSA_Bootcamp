@@ -1,0 +1,51 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "elements": [
+    {
+      "id": "45NTbcKr-W-o1FzuLD0ly",
+      "type": "text",
+      "x": 120,
+      "y": 138,
+      "width": 291.982421875,
+      "height": 175,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "a0",
+      "roundness": null,
+      "seed": 2013055375,
+      "version": 112,
+      "versionNonce": 839966063,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1798220225336,
+      "link": null,
+      "locked": false,
+      "text": "Given:\n\n    Prime No. -> P\n\ntofind: a & b\ni. P mod a = P mod b, x mod y = \nii. 2<= a<b<=P",
+      "fontSize": 20,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Given:\n\n    Prime No. -> P\n\ntofind: a & b\ni. P mod a = P mod b, x mod y = \nii. 2<= a<b<=P",
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff"
+  },
+  "files": {}
+}
